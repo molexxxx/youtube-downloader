@@ -52,7 +52,7 @@
     "opusscript": "^0.1.1",
     "sodium-native": "^5.2.2",
     "yauzl": "^3.4.0",
-    "youtube-dl-exec": "^3.1.19"
+    "youtube-dl-exec": "^3.1.20"
   },
   "devDependencies": {
     "@electron-toolkit/tsconfig": "^2.0.0",
